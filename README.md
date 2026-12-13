@@ -1,5 +1,7 @@
 # Order and profit analysis (Excel)
 
+![Dashboard preview](preview.png)
+
 An Excel analysis of 3,678 retail orders placed in 2019 and 2020. The workbook answers ten fixed business questions with pivot tables and presents the same answers as a one-page dashboard that can be filtered by month and year.
 
 **File:** `order_sales.xlsx`
